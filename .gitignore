@@ -1,0 +1,46 @@
+# =====================================================================
+# 교과서 PDF·수업자료(primary_data/)는 의도적으로 추적 포함합니다.
+# 단, 개인정보 보호를 위해 명단·명렬표·엑셀 파일은 모든 경로에서 영구 제외합니다.
+# =====================================================================
+secondary_data/*명단*
+secondary_data/*명렬*
+secondary_data/roster_*
+secondary_data/student*
+secondary_data/learner*
+secondary_data/*.xlsx
+**/*명단*
+**/*명렬*
+**/*roster*
+**/*student*
+**/*learner*
+**/*trainee*
+**/*participants*
+*.xlsx
+*.xls
+
+# 환경변수 / API 키 / 인증 파일 / 토큰 포함 복사 잔여 파일 차단
+.env
+.env.*
+credentials.json
+token.json
+.clasprc.json
+scripts/05_upload_notion_images.py
+intermediate_results/notion_image_uploads.json
+
+# 기존 연수용 복사 잔여 스크립트·도식 산출물 제외
+scripts/01_extract_roster.py
+scripts/04_render_eli5_diagrams.py
+intermediate_results/eli5_diagrams/
+visualizations/eli5_*.png
+
+# Dependencies & build artifacts
+node_modules/
+.next/
+out/
+dist/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
